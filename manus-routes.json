@@ -1,0 +1,56 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Advogado Ribeirão Preto"
+    },
+    {
+      "path": "/servicos/cobertura-do-plano-de-saude/",
+      "title": "Questões com plano de saúde"
+    },
+    {
+      "path": "/servicos/responsabilidade-por-erro-medico/",
+      "title": "Responsabilidade por erro médico ou hospitalar"
+    },
+    {
+      "path": "/servicos/defesa-de-profissionais-da-saude/",
+      "title": "Defesa de profissionais da saúde"
+    },
+    {
+      "path": "/bairros/centro/",
+      "title": "Direito da Saúde no Centro"
+    },
+    {
+      "path": "/bairros/jardim-botanico/",
+      "title": "Direito da Saúde no Jardim Botânico"
+    },
+    {
+      "path": "/bairros/nova-alianca/",
+      "title": "Direito da Saúde no Nova Aliança"
+    },
+    {
+      "path": "/bairros/vila-tiberio/",
+      "title": "Direito da Saúde no Vila Tibério"
+    },
+    {
+      "path": "/bairros/bonfim-paulista/",
+      "title": "Direito da Saúde no Bonfim Paulista"
+    },
+    {
+      "path": "/bairros/campos-eliseos/",
+      "title": "Direito da Saúde no Campos Elíseos"
+    },
+    {
+      "path": "/sobre/",
+      "title": "Sobre este site"
+    },
+    {
+      "path": "/perguntas-frequentes/",
+      "title": "Perguntas frequentes"
+    },
+    {
+      "path": "/politica-de-privacidade/",
+      "title": "Política de privacidade"
+    }
+  ]
+}
