@@ -1,15 +1,15 @@
 FOTOS ILUSTRATIVAS DO SITE
 
-O HTML e o CSS referenciam cinco endereços públicos do Managed Storage do projeto. A ferramenta não cria cópias locais no repositório. As descrições abaixo registram as cenas previstas para as imagens; depois da conclusão da geração, exporte os assets e, para um ZIP Vercel independente, converta-os para JPG em img/ e atualize as referências.
+Os cinco assets abaixo estão versionados em img/ e são referenciados localmente no HTML e no CSS:
 
-hero.jpg (16:9): Mesa simples de consulta fotografada em estilo documental, pasta fechada, papéis sem texto legível e caneta. Objetos à direita e espaço negativo à esquerda para o título; luz natural. Sem pessoas, logotipos ou elementos identificáveis.
+hero.webp (16:9): Mesa simples de consulta em estilo documental, pasta fechada, papéis sem texto legível e caneta. Objetos à direita e espaço negativo à esquerda para o título; luz natural. Sem pessoas, logotipos ou elementos identificáveis.
 
-sobre.jpg (4:3): Sala de consulta modesta e vazia, duas cadeiras diante de mesa simples com pasta, caneta e papéis sem texto legível; luz natural, sem pessoas ou marca.
+sobre.webp (4:3): Sala de consulta modesta e vazia, duas cadeiras diante de mesa simples com pasta, caneta e papéis sem texto legível; luz natural, sem pessoas ou marca.
 
-cobertura-do-plano-de-saude.jpg (4:3): Cartão genérico em branco, sem palavras ou marca, pasta fechada, papéis neutros e caneta numa mesa; luz natural, sem dados pessoais.
+cobertura-plano-saude.webp (4:3): Cartão genérico em branco, sem palavras ou marca, pasta fechada, papéis neutros e caneta numa mesa; luz natural, sem dados pessoais.
 
-responsabilidade-por-erro-medico.jpg (4:3): Estetoscópio junto a pasta e papéis ilegíveis numa mesa, corredor clínico desfocado e não identificável; sem pessoas, sangue, marcas ou dados de saúde.
+responsabilidade-medica.webp (4:3): Estetoscópio junto a pasta e papéis ilegíveis numa mesa, corredor clínico desfocado e não identificável; sem pessoas, sangue, marcas ou dados de saúde.
 
-defesa-de-profissionais-da-saude.jpg (4:3): Jaleco branco sobre cadeira vazia ao lado de pasta e documentos sem texto, em sala modesta com luz natural; sem pessoa, emblema ou logotipo.
+defesa-profissionais-saude.webp (4:3): Jaleco branco sobre cadeira vazia ao lado de pasta e documentos sem texto, em sala modesta com luz natural; sem pessoa, emblema ou logotipo.
 
 As cenas são ilustrativas e não representam o Dr. Daniel Manfrin, seu escritório, equipe, atendimento ou casos reais.

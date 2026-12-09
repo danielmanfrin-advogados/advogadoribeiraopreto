@@ -6,9 +6,11 @@ Site estático em português, com 13 páginas em HTML, CSS e JavaScript.
 
 Importe este repositório na Vercel. A configuração usa `npm run build` e publica a pasta `dist`, conforme `vercel.json`.
 
-## Pendências antes de publicar
+## Imagens
 
-As páginas usam cinco caminhos `/manus-storage/...` para imagens gerenciadas pelo projeto Manus. A Vercel não serve esses caminhos. Para exibir as fotos na Vercel, coloque os arquivos finais em `img/` e atualize os caminhos em `style.css` e nas páginas HTML.
+As cinco imagens ilustrativas estão incluídas em `img/` como arquivos WebP. As páginas e o CSS usam caminhos locais `/img/`, e o build copia os arquivos para `dist/`. As cenas são ilustrativas e não representam o Dr. Daniel Manfrin, seu escritório, equipe, atendimento ou casos reais.
+
+## Pendências antes de publicar
 
 A política de privacidade ainda contém `[informar nome do controlador e canal de contato]`. Substitua esse texto pelo nome e contato do responsável antes de colocar o site no ar.
 

@@ -14,7 +14,7 @@ Os botões WhatsApp e Ligue agora abrem os canais publicados no site oficial. O 
 
 3. IMAGENS
 
-Cinco endereços de imagem ilustrativa estão referenciados no HTML e no CSS por caminhos públicos do Managed Storage do projeto. Esses caminhos não correspondem a cópias locais no repositório. Para um ZIP independente na Vercel, exporte os assets concluídos para img/ e altere as referências para /img/nome-do-arquivo.jpg. img/PROMPTS.txt registra as cenas previstas.
+Cinco imagens ilustrativas estão versionadas em img/ como arquivos WebP e referenciadas localmente no HTML e no CSS. O build copia os arquivos para dist/, então eles acompanham o deploy na Vercel. img/PROMPTS.txt registra os nomes e as cenas. As imagens não representam o Dr. Daniel Manfrin, seu escritório, equipe, atendimento ou casos reais.
 
 4. RASTREAMENTO
 
